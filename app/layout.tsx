@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import PageTransit from "@/components/PageTransition";
+import Staireffect from "@/components/Staireffect";
 
 
 const inter = Inter({
@@ -36,6 +37,7 @@ export default function RootLayout({
       >
         <Header />
         <PageTransit>
+          <Staireffect />
           {children}
         </PageTransit>
       </body>

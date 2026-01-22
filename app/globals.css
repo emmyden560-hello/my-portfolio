@@ -6,6 +6,8 @@
   --color-primary: var(--primary);
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
+  --font-jetbrains-mono: var(--font-jetbrains-mono);
+    --font-inter: var(--font-inter),;
 }
 
 :root {
@@ -17,7 +19,19 @@
 
 @layer base {
   body {
-    @apply font-[var(--font-jetbrains-mono)] bg-primary text-foreground antialiased;
+    @apply font-jetbrains-mono bg-primary text-foreground antialiased;
+  }
+
+  .h1 {
+    @apply text-[48px] lg:text-[80px] leading-[1.1] font-semibold;
+  }
+
+  .h2 {
+    @apply text-[36px] lg:text-[48px] leading-[1.1] font-semibold;
+  }
+
+  .h3 {
+    @apply text-[20px] lg:text-[24px] leading-[1.1] font-semibold;
   }
 }
 
@@ -27,4 +41,13 @@
 
 .font-mono {
   font-family: var(--font-jetbrains-mono), monospace;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
